@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Aiman 💜</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(-45deg,#1a001f,#3b0057,#5b008a,#7b2cbf);
+      background-size:400% 400%;
+      animation:bg 10s ease infinite;
+      overflow:hidden;
+      font-family: 'Patrick Hand', cursive;
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:750px;
+      padding:40px;
+      text-align:center;
+      background:rgba(255,255,255,0.08);
+      border-radius:25px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 0 35px rgba(180,0,255,0.5);
+      animation:fade 2s ease;
+    }
+
+    h1{
+      font-size:65px;
+      color:#f7c8ff;
+      margin-bottom:15px;
+      text-shadow:0 0 15px rgba(255,255,255,0.5);
+    }
+
+    .doodle{
+      font-size:42px;
+      margin-bottom:25px;
+      color:#ffd6ff;
+      transform:rotate(-2deg);
+    }
+
+    p{
+      font-size:24px;
+      line-height:1.8;
+      color:#f3e8ff;
+    }
+
+    .emoji{
+      font-size:40px;
+      margin-top:20px;
+      animation:float 2s infinite ease-in-out;
+    }
+
+    button{
+      margin-top:30px;
+      padding:14px 35px;
+      border:none;
+      border-radius:40px;
+      background:#c77dff;
+      color:white;
+      font-size:20px;
+      cursor:pointer;
+      transition:0.3s;
+      font-family:'Patrick Hand', cursive;
+      box-shadow:0 0 20px rgba(199,125,255,0.7);
+    }
+
+    button:hover{
+      transform:scale(1.08);
+      background:#e0aaff;
+    }
+
+    #extra{
+      display:none;
+      margin-top:25px;
+      font-size:25px;
+      color:#ffe5ff;
+      animation:fade 1s ease;
+    }
+
+    @keyframes bg{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes float{
+      0%{transform:translateY(0);}
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <audio autoplay loop>
+    <source src="popular.mp3" type="audio/mp3">
+  </audio>
+
+  <div class="container">
+
+    <h1>I'm Sorry 💜</h1>
+
+    <div class="doodle">
+      i like you aiman 🫶✨
+    </div>
+
+    <p>
+      Aiman, I know I broke your trust and hurt you 😔<br>
+      I truly regret everything 💔<br><br>
+
+      You are really special to me 🌙💜<br>
+      I miss our talks, our moments, and your presence 🥹<br><br>
+
+      I don't expect everything to become okay instantly.<br>
+      I just hope one day you can see that I'm genuinely sorry 🤍
+    </p>
+
+    <div class="emoji">
+      💜✨🫶🥺🌙
+    </div>
+
+    <button onclick="showMessage()">
+      Click Here 💌
+    </button>
+
+    <div id="extra">
+      Thank you for being part of my life Aiman 💜
+    </div>
+
+  </div>
+
+  <script>
+    function showMessage(){
+      document.getElementById("extra").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
